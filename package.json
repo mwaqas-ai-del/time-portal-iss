@@ -1,0 +1,25 @@
+{
+  "name": "hr-time-tracking-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "generate:sample": "node scripts/generate-sample-data.mjs",
+    "migrate": "node scripts/migrate-local-data.mjs",
+    "bootstrap:admin": "node scripts/bootstrap-supabase-admin.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "@vitejs/plugin-react": "^4.3.1",
+    "dotenv": "^16.4.5",
+    "lucide-react": "^0.468.0",
+    "papaparse": "^5.4.1",
+    "vite": "^5.4.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {}
+}
